@@ -1,0 +1,23 @@
+# Core
+scapy
+manuf
+requests
+python-dotenv
+pyyaml
+pyttsx3
+plyer
+
+# DB + Server
+sqlmodel
+psycopg2-binary
+fastapi
+uvicorn
+python-jose[cryptography]
+passlib[bcrypt]
+redis
+websockets
+
+# Voice
+vosk
+pvporcupine
+sounddevice

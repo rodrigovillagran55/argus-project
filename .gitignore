@@ -1,0 +1,16 @@
+# Archivos de caché y compilados de Python
+__pycache__/
+*.pyc
+
+# Archivo de variables de entorno (¡Contiene secretos!)
+.env
+
+# Base de datos local (No subir datos)
+*.db
+*.db-journal
+
+# Archivos de registro
+/logs/
+
+# Modelos de voz descargados (son muy pesados)
+/models/vosk-model-small-es-0.42/
